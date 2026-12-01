@@ -1,0 +1,17 @@
+{
+  "name": "beon-playwright-exercises",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:ui": "playwright test tests/ui",
+    "test:headed": "set PLAYWRIGHT_SLOW_MO_MS=500&& playwright test tests/ui --headed --workers=1",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3"
+  }
+}
